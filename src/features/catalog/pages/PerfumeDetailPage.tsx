@@ -113,7 +113,7 @@ export function PerfumeDetailPage() {
             {!perfume.inStock && <Badge variant="dark">Agotado</Badge>}
           </div>
 
-          <p className="mt-4 text-xs uppercase tracking-[0.18em] text-stone">
+          <p className="mt-4 text-sm uppercase tracking-[0.18em] text-stone">
             {perfume.brand}
             {perfume.fragranceFamily ? ` · ${perfume.fragranceFamily}` : ''}
           </p>
@@ -144,7 +144,7 @@ export function PerfumeDetailPage() {
             <div className="mt-6 grid grid-cols-2 gap-4 border-t border-hairline pt-6">
               {perfume.intensity && (
                 <div>
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-stone">
+                  <span className="block text-xs uppercase tracking-[0.16em] text-stone">
                     Intensidad
                   </span>
                   <p className="mt-1 text-xs sm:text-sm font-medium text-obsidian">
@@ -154,7 +154,7 @@ export function PerfumeDetailPage() {
               )}
               {perfume.longevity && (
                 <div>
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-stone">
+                  <span className="block text-xs uppercase tracking-[0.16em] text-stone">
                     Duración estimada
                   </span>
                   <p className="mt-1 text-xs sm:text-sm font-medium text-obsidian">
@@ -167,16 +167,16 @@ export function PerfumeDetailPage() {
 
           {hasNotes && (
             <div className="mt-8 border-t border-hairline pt-6 space-y-4">
-              <h2 className="text-xs uppercase tracking-[0.18em] text-champagne-dark font-semibold">
+              <h2 className="text-sm uppercase tracking-[0.18em] text-champagne-dark font-semibold">
                 Pirámide Olfativa
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="p-3.5 bg-sand/50 border border-hairline">
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-stone">
+                  <span className="block text-xs uppercase tracking-[0.16em] text-stone">
                     Salida
                   </span>
-                  <p className="mt-1 text-xs font-medium text-obsidian leading-relaxed">
+                  <p className="mt-1 text-sm font-medium text-obsidian leading-relaxed">
                     {perfume.notes.top.length > 0
                       ? perfume.notes.top.join(', ')
                       : '—'}
@@ -184,10 +184,10 @@ export function PerfumeDetailPage() {
                 </div>
 
                 <div className="p-3.5 bg-sand/50 border border-hairline">
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-stone">
+                  <span className="block text-xs uppercase tracking-[0.16em] text-stone">
                     Corazón
                   </span>
-                  <p className="mt-1 text-xs font-medium text-obsidian leading-relaxed">
+                  <p className="mt-1 text-sm font-medium text-obsidian leading-relaxed">
                     {perfume.notes.heart.length > 0
                       ? perfume.notes.heart.join(', ')
                       : '—'}
@@ -195,10 +195,10 @@ export function PerfumeDetailPage() {
                 </div>
 
                 <div className="p-3.5 bg-sand/50 border border-hairline">
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-stone">
+                  <span className="block text-xs uppercase tracking-[0.16em] text-stone">
                     Fondo
                   </span>
-                  <p className="mt-1 text-xs font-medium text-obsidian leading-relaxed">
+                  <p className="mt-1 text-sm font-medium text-obsidian leading-relaxed">
                     {perfume.notes.base.length > 0
                       ? perfume.notes.base.join(', ')
                       : '—'}

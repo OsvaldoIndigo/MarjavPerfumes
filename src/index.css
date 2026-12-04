@@ -12,13 +12,14 @@
   --color-sand: #F2EFE9;
   --color-champagne: #C8A27C;
   --color-champagne-dark: #A8825C;
-  --color-stone: #6E6D68;
+  --color-stone: #0c0d0d;
   --color-hairline: #E5E2DC;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
+    font-size: 17px;
     scroll-behavior: smooth;
     color: var(--color-obsidian);
     background-color: var(--color-ivory);

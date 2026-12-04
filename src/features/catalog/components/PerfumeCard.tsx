@@ -52,7 +52,7 @@ export function PerfumeCard({ perfume, onAddToCart }: PerfumeCardProps) {
       </Link>
 
       <div className="flex flex-1 flex-col p-4 sm:p-5">
-        <div className="flex items-center justify-between gap-2 text-[11px] uppercase tracking-[0.14em] text-stone">
+        <div className="flex items-center justify-between gap-2 text-xs uppercase tracking-[0.14em] text-stone">
           <span className="truncate">{perfume.brand}</span>
           <span className="shrink-0">{presentationLabel}</span>
         </div>
@@ -67,7 +67,7 @@ export function PerfumeCard({ perfume, onAddToCart }: PerfumeCardProps) {
         </Link>
 
         {highlightNotes.length > 0 && (
-          <p className="mt-2 text-xs text-stone line-clamp-1">
+          <p className="mt-2 text-sm text-stone line-clamp-1">
             {highlightNotes.join(' · ')}
           </p>
         )}
@@ -79,7 +79,7 @@ export function PerfumeCard({ perfume, onAddToCart }: PerfumeCardProps) {
             </span>
             {perfume.previousPrice != null &&
               perfume.previousPrice > perfume.price && (
-                <span className="ml-2 text-xs text-stone line-through">
+                <span className="ml-2 text-sm text-stone line-through">
                   {formatCurrency(perfume.previousPrice, perfume.currency)}
                 </span>
               )}

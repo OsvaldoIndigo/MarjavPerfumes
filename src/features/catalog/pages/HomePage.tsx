@@ -58,7 +58,7 @@ export function HomePage() {
           </span>
 
           <h1 className="mt-3 font-serif text-3xl sm:text-5xl lg:text-6xl text-obsidian max-w-3xl leading-[1.15]">
-            Esencias que dejan huella antes de pronunciar palabra
+            Esencias que dejan huella antes de pronunciar una palabra
           </h1>
 
           <p className="mt-5 text-sm sm:text-base text-stone max-w-xl leading-relaxed">

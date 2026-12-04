@@ -8,7 +8,7 @@ import type {
 } from '@/types/database';
 import type { Perfume } from '@/types/perfume';
 
-export const DEFAULT_WHATSAPP_NUMBER = '526674591996';
+export const DEFAULT_WHATSAPP_NUMBER = '526672685748';
 
 const PUBLIC_PERFUME_COLUMNS =
   'id, name, brand, slug, description, price, previous_price, presentation, fragrance_family, top_notes, heart_notes, base_notes, intensity, longevity, image_url, image_path, is_available, is_published, is_featured, created_at, updated_at';
